@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hardik Pandya - Battlegrounds Profile</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Rajdhani:wght@400;500;600;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Rajdhani', 'sans-serif'],
+              display: ['Oswald', 'sans-serif'],
+              mono: ['Share Tech Mono', 'monospace'],
+            },
+            colors: {
+              'pubg-dark': '#050505',
+              'pubg-gray': '#121212',
+              'pubg-yellow': '#ffb400', 
+              'pubg-orange': '#ff5e00',
+              'pubg-dim': '#2a2a2a',
+            },
+            backgroundImage: {
+              'tech-grid': "linear-gradient(rgba(255, 180, 0, 0.03) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 180, 0, 0.03) 1px, transparent 1px)",
+              'hex-pattern': "url('https://www.transparenttextures.com/patterns/carbon-fibre.png')",
+            },
+            animation: {
+              'spin-slow': 'spin 10s linear infinite',
+              'pulse-fast': 'pulse 1.5s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'scan': 'scan 4s linear infinite',
+              'glitch': 'glitch 1s linear infinite',
+            },
+            keyframes: {
+              scan: {
+                '0%': { transform: 'translateY(-100%)' },
+                '100%': { transform: 'translateY(100%)' },
+              },
+              glitch: {
+                '2%, 64%': { transform: 'translate(2px,0) skew(0deg)' },
+                '4%, 60%': { transform: 'translate(-2px,0) skew(0deg)' },
+                '62%': { transform: 'translate(0,0) skew(5deg)' },
+              }
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      body {
+        background-color: #050505;
+        color: #e5e5e5;
+        font-family: 'Rajdhani', sans-serif;
+        overflow-x: hidden;
+        cursor: crosshair; /* Tactical Cursor */
+      }
+      
+      /* Custom Scrollbar */
+      ::-webkit-scrollbar {
+        width: 8px;
+        background: #111;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #333;
+        border: 1px solid #444;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #ffb400;
+      }
+
+      /* Selection Color */
+      ::selection {
+        background: #ffb400;
+        color: #000;
+      }
+      
+      /* Tech Patterns */
+      .bg-tech-mesh {
+        background-size: 40px 40px;
+        background-image: 
+          linear-gradient(to right, rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+          linear-gradient(to bottom, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+      }
+
+      .glass-panel {
+        background: rgba(20, 20, 20, 0.7);
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.05);
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+      }
+
+      /* Advanced Clip Paths */
+      .clip-tech-card {
+        clip-path: polygon(
+          0 0, 
+          100% 0, 
+          100% calc(100% - 20px), 
+          calc(100% - 20px) 100%, 
+          0 100%
+        );
+      }
+      
+      .clip-tech-button {
+        clip-path: polygon(
+          10px 0, 100% 0, 
+          100% calc(100% - 10px), calc(100% - 10px) 100%, 
+          0 100%, 0 10px
+        );
+      }
+
+      .clip-slant-right {
+        clip-path: polygon(0 0, 100% 0, 95% 100%, 0% 100%);
+      }
+
+      /* Glitch & Text Effects */
+      .text-glow {
+        text-shadow: 0 0 10px rgba(255, 180, 0, 0.5);
+      }
+      
+      .text-outline-dim {
+        -webkit-text-stroke: 1px rgba(255, 255, 255, 0.1);
+        color: transparent;
+      }
+
+      /* Animations */
+      @keyframes scanline {
+        0% { transform: translateY(-100%); opacity: 0.5; }
+        100% { transform: translateY(100%); opacity: 0.5; }
+      }
+      .animate-scanline {
+        animation: scanline 3s linear infinite;
+      }
+
+      @keyframes radar-spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+      .radar-scanner {
+        animation: radar-spin 4s linear infinite;
+        background: conic-gradient(from 0deg, transparent 0deg, transparent 270deg, rgba(255, 180, 0, 0.4) 360deg);
+      }
+
+      /* CRT Grain */
+      .crt-overlay {
+        background: repeating-linear-gradient(
+          0deg,
+          rgba(0, 0, 0, 0.15),
+          rgba(0, 0, 0, 0.15) 1px,
+          transparent 1px,
+          transparent 2px
+        );
+        pointer-events: none;
+      }
+
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "recharts": "https://aistudiocdn.com/recharts@^3.5.0"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>
