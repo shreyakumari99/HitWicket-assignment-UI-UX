@@ -1,4 +1,4 @@
-# BattleCric: Gamified Player Profile Redesign
+# ESPN Cricinfo: Gamified Player Profile Redesign
 > **A Hitwicket UI/UX Design Assignment Submission**
 
 ## 🎮 Project Overview
